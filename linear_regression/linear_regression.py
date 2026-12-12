@@ -1,4 +1,5 @@
 import numpy as np
+#import matplotlib.pyplot as plt
 
 rng = np.random.default_rng(0)
 x = rng.uniform(0, 10, 100)
@@ -19,4 +20,9 @@ for step in range(1000):
         print(step, loss, w, b)
 
 print(np.polyfit(x,y,1))
+
+# plt.scatter(x,y)
+# plt.show()
+
+print(x[:5],y[:5])
 
