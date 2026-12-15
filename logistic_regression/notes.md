@@ -1,5 +1,6 @@
 prediction: i think its linear regression for classification it just adds a sigmoid 
-correction:
+correction: Models LOG-ODDS of class membership. Sigmoid squashes to [0,1] probabilities. Key: gives CALIBRATED probabilities,
+not just classifications. Threshold selection is a BUSINESS decision. Fails with class imbalance and unrelated features.
 
 1. The sigmoid turns any z into a number between 0 and 1. Predict class 1 when p > 0.5, which is the same as z > 0. The line 
 where z = 0 is the decision boundary.
