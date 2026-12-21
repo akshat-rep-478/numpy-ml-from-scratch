@@ -6,12 +6,12 @@ against scikit-learn.
 
 ## Models
 
-| Model | Status | Check |
-| --- | --- | --- |
-| Linear regression (gradient descent) | Done | Matches `np.polyfit` |
-| Logistic regression (gradient descent) | Done | Compared with scikit-learn |
-| Decision tree | In progress | |
-| k-means | In progress | |
+| Model | Status      | Check                                                      |
+| --- |-------------|------------------------------------------------------------|
+| Linear regression (gradient descent) | Done        | Matches `np.polyfit`                                       |
+| Logistic regression (gradient descent) | Done        | Compared with scikit-learn                                 |
+| Decision tree | Done        | Decision tree with Gini split, tested against scikit-learn |
+| k-means | In progress |                                                            |
 
 ## How it works (you can find more insights in the notes section in the directory of my repo)
 
