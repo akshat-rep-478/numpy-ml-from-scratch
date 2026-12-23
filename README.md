@@ -30,6 +30,8 @@ same as scikit-learn.
 2. My decison tree makes the same prediction as scikit-learn for every point at every
 depth, and picks the same first split with the same score. The thresholds differ only 
 around the 8th decimal place, because scikit-learn stores thresholds at lower precision.
+3. K-Means Results depend on initial centroids: 2 of 10 seeds converged to a solution with 4x 
+   higher inertia. Running several starts and keeping the lowest inertia fixes this.
 
 ## What I learned
 Linear Regression
@@ -45,6 +47,14 @@ Decision Tree
   the data the tree was trained on.
 - One split can't separate alternating labels (best score about 0.43 vs
   0.5 worst case), so a tree has to split many times to fit them.
+K - Means 
+- The algorithm only finds a local minimum, and where it ends up depends on where it starts.
+- Nothing in the output tells you a run was bad. The only signal is comparing inertia across runs.
+- With seed 2, two starting centroids landed in the same blob. k-means converged without error to 
+  a solution with four times the inertia, because it never moves a centroid across to another group.
+- ![k-means points](images/kmeans_points.png)
+- ![good start](images/kmeans_good_start.png)
+
 
 
 
