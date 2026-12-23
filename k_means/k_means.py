@@ -91,7 +91,8 @@ if __name__ == '__main__':
     plt.savefig("images/kmeans_points.png", dpi=150)
     plt.show()
 
-    plt.scatter(X[:, 0], X[:, 1], c=labels, s=10)
+    colors = np.array(["tab:blue", "tab:green", "tab:orange"])
+    plt.scatter(X[:, 0], X[:, 1], c=colors[labels], s=10)
     plt.scatter(centroids[:, 0], centroids[:, 1], c="red", marker="x", s=100)
     plt.savefig("images/kmeans_good_start.png", dpi=150)
     plt.show()
@@ -110,4 +111,14 @@ if __name__ == '__main__':
         # plt.scatter(centroids[:, 0], centroids[:, 1], c="red", marker="x", s=100)
         # plt.show()
 
+    print("\n--- kmeans_bad_start ---")
+    init = np.array([[0, 0], [0.5, 0.5], [0, 7]], dtype=float)
+    centroids, labels, inertia, iters = kmeans(X, init)
+
+    colors = np.array(["tab:blue", "tab:green", "tab:orange"])
+    plt.scatter(X[:, 0], X[:, 1], c=colors[labels], s=10)
+    plt.scatter(centroids[:, 0], centroids[:, 1], c="red", marker="x", s=100)
+    plt.title(f"two in (0,0), one in (0,7): inertia {inertia:.0f}")
+    plt.savefig("images/kmeans_bad_start.png", dpi=150)
+    plt.show()
 

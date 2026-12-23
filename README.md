@@ -64,6 +64,11 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
   <img src="k_means/images/kmeans_good_start.png" width="380" alt="Good start: three clean clusters">
 </p>
 
+- A bad run data 
+<p>
+  <img src="k_means/images/kmeans_bad_start.png" width="380" alt="Bad start: one cluster covers two blobs">
+</p>
+
 
 
 
