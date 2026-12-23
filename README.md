@@ -55,8 +55,8 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
 - Nothing in the output tells you a run was bad. The only signal is comparing inertia across runs.
 - With seed 2, two starting centroids landed in the same blob. k-means converged without error to 
   a solution with four times the inertia, because it never moves a centroid across to another group.
-- ![k-means points](images/kmeans_points.png)
-- ![good start](images/kmeans_good_start.png)
+- ![k-means points](k_means/images/kmeans_points.png)
+- ![good start](k_means/images/kmeans_good_start.png)
 
 
 
