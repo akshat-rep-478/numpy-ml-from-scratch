@@ -37,6 +37,7 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
 --Linear Regression
 - Where a gradient comes from, and why `dw = mean(error * x)`.
 - Too large a learning rate stops the model settling.
+
 --Logistic Regression 
 - `log(0)` gives `nan`, so the loss needs `np.clip`.
 - With perfectly separable data, the weights keep growing, because no best
