@@ -34,7 +34,7 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
    higher inertia. Running several starts and keeping the lowest inertia fixes this.
 
 ## What I learned
-Linear Regression
+--Linear Regression
 - Where a gradient comes from, and why `dw = mean(error * x)`.
 - Too large a learning rate stops the model settling.
 Logistic Regression 
