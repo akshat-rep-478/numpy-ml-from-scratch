@@ -79,3 +79,10 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
     pip install numpy scikit-learn matplotlib
     python linear_regression.py
     python logistic_regression.py
+    python decision_tree_2.py          
+    cd k_means
+    python k_means.py
+
+- Note : matplotlib windows will open when kmeans.py runs, and the script pauses until you close each one. 
+  Telling the reader to close the window to continue.
+- Saying what output to expect, so you know it worked, for example "labels agree: 1.0, inertia matches scikit-learn".
