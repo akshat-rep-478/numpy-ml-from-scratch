@@ -42,12 +42,14 @@ around the 8th decimal place, because scikit-learn stores thresholds at lower pr
 - `log(0)` gives `nan`, so the loss needs `np.clip`.
 - With perfectly separable data, the weights keep growing, because no best
   finite answer exists.
+
 --Decision Tree 
 - Training accuracy rises with depth (0.90 at depth 1, 0.94 at depth 5).
   That is overfitting risk, not proof of quality, because I measured it on
   the data the tree was trained on.
 - One split can't separate alternating labels (best score about 0.43 vs
   0.5 worst case), so a tree has to split many times to fit them.
+
 --K - Means 
 - The algorithm only finds a local minimum, and where it ends up depends on where it starts.
 - Nothing in the output tells you a run was bad. The only signal is comparing inertia across runs.
